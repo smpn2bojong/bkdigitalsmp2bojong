@@ -10,7 +10,7 @@
    ============================================================ */
 
 /* URL Web App — HARUS sama dengan DEFAULT_API_URL di script.js. */
-const API_URL = 'https://script.google.com/macros/s/AKfycbzc9y8HDHpuNpo6_HPWVJkAy3iGdcBiNstvZnPF6VM_QxcEhFJGM8YEc7kfdp2cg4AEyw/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbwwi6nN6lFET_2xeEla2kENUm31S1oRDZr65IEhVwMaC8ZnimFLueLgqjcQIlPuR1QvRA/exec';
 
 const LS_TOKEN = 'bk_piket_token';
 const LS_NAMA = 'bk_piket_nama';
@@ -76,6 +76,7 @@ function enterApp(){
   $('#loginView').classList.add('hidden');
   $('#appView').classList.remove('hidden');
   busy = false; lastCode = '';
+  $('#petugasNama').textContent = localStorage.getItem(LS_NAMA) || 'Guru Piket';
   resetStandby('Menyalakan kamera...');
   startCamera();
   loadSchoolProfile();
